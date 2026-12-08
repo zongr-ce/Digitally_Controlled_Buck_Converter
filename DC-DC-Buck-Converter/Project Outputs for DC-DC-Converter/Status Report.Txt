@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : PCB Document [buck-converter.PcbDoc]
+   Generated File[buck-converter.TXT]
+   Generated File[buck-converter.LDP]
+   Generated File[buck-converter.DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 6:06:44 PM On 6/15/2026

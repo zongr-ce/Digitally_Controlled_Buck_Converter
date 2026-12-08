@@ -1,0 +1,351 @@
+Protel Design System Design Rule Check
+PCB File : C:\Users\zongr\Desktop\Projects\Digitally controlled buck converter\DC-DC-Buck-Converter\buck-converter.PcbDoc
+Date     : 6/16/2026
+Time     : 6:14:58 PM
+
+Processing Rule : Clearance Constraint (Gap=0.254mm) (All),(All)
+   Violation between Clearance Constraint: (0.051mm < 0.254mm) Between Pad CR1-1(31.146mm,53.5mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.254mm) Between Pad CR1-1(31.146mm,53.5mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.254mm) Between Pad CR1-1(31.146mm,53.5mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.254mm) Between Pad CR1-1(31.146mm,53.5mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.254mm) Between Pad CR1-2(34.854mm,53.5mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.254mm) Between Pad CR1-2(34.854mm,53.5mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.254mm) Between Pad CR1-2(34.854mm,53.5mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.254mm) Between Pad CR1-2(34.854mm,53.5mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.254mm) Between Pad CR2-1(57.207mm,59.5mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.254mm) Between Pad CR2-1(57.207mm,59.5mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.254mm) Between Pad CR2-2(52.793mm,59.5mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.254mm) Between Pad CR2-2(52.793mm,59.5mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (Collision < 0.254mm) Between Pad Q1-3(52.96mm,61.93mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+Rule Violations :13
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.5mm) (Max=0.5mm) (Preferred=0.5mm) (InNet('GND'))
+   Violation between Width Constraint: Track (33.5mm,74.025mm)(33.5mm,74.025mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (33.5mm,74.025mm)(33.5mm,76mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (35.025mm,67.5mm)(37mm,67.5mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (35mm,67.525mm)(35.025mm,67.5mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (37.025mm,67.25mm)(37.025mm,67.5mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (37.025mm,67.25mm)(37.5mm,66.775mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (37.05mm,67.55mm)(37.05mm,70mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (37.5mm,66.5mm)(37.5mm,66.775mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (37.5mm,66.5mm)(39.5mm,64.5mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (37mm,67.5mm)(37.025mm,67.5mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (37mm,67.5mm)(37.05mm,67.55mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (39.5mm,64.5mm)(41.95mm,64.5mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (41.95mm,64.5mm)(42mm,64.55mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (41mm,76.3mm)(41mm,77.5mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (41mm,77.5mm)(42.5mm,79mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (44.2mm,48.5mm)(46mm,48.5mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (44mm,48.3mm)(44.2mm,48.5mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (46.5mm,46.5mm)(46.5mm,48mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (46mm,48.5mm)(46.5mm,48mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (51.016mm,97.984mm)(51.016mm,98.984mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (51.016mm,97.984mm)(52.2mm,96.8mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (51mm,99mm)(51.016mm,98.984mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (52.2mm,95mm)(52.2mm,96.8mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (54.5mm,86.55mm)(54.626mm,86.676mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (54.626mm,86.676mm)(56.208mm,86.676mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (56.208mm,86.676mm)(57mm,87.468mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (57.149mm,88mm)(59mm,88mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (57mm,87.468mm)(57mm,87.5mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (57mm,87.5mm)(57mm,87.851mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (57mm,87.851mm)(57.149mm,88mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (58.672mm,70.037mm)(58.672mm,71.343mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (58mm,68.5mm)(58mm,69.365mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (58mm,69.365mm)(58.672mm,70.037mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (59.5mm,88.5mm)(59.5mm,89.525mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (59mm,88mm)(59.5mm,88.5mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+Rule Violations :35
+
+Processing Rule : Width Constraint (Min=0.5mm) (Max=0.5mm) (Preferred=0.5mm) (InNet('NetC4_1'))
+   Violation between Width Constraint: Track (56.964mm,65.095mm)(57.055mm,65.095mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (56.964mm,65.095mm)(61.093mm,65.095mm) on Bottom Layer Actual Width = 0.8mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (57.055mm,65.095mm)(57.207mm,64.943mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (57.207mm,59.5mm)(57.207mm,64.943mm) on Bottom Layer Actual Width = 0.8mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (61.093mm,65.095mm)(61.132mm,65.133mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+Rule Violations :5
+
+Processing Rule : Width Constraint (Min=0.5mm) (Max=0.5mm) (Preferred=0.5mm) (InNet('NetC4_2'))
+   Violation between Width Constraint: Track (49.801mm,81.301mm)(55.5mm,81.301mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (49mm,80.5mm)(49.801mm,81.301mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (49mm,80.5mm)(54.89mm,80.5mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (52.96mm,61.93mm)(52.96mm,62.795mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (52.96mm,62.795mm)(55.5mm,65.335mm) on Top Layer Actual Width = 0.8mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (54.89mm,80.5mm)(55.46mm,79.93mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (55.46mm,79.93mm)(55.5mm,79.89mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (55.5mm,65.335mm)(55.5mm,73.5mm) on Top Layer Actual Width = 0.8mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (55.5mm,73.5mm)(55.5mm,79.89mm) on Top Layer Actual Width = 0.8mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (55.5mm,73.5mm)(60mm,73.5mm) on Top Layer Actual Width = 0.8mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (56.964mm,67.635mm)(58.691mm,67.635mm) on Bottom Layer Actual Width = 0.8mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (58.691mm,67.635mm)(59.028mm,67.972mm) on Bottom Layer Actual Width = 0.8mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (59.028mm,67.972mm)(59.109mm,67.972mm) on Bottom Layer Actual Width = 0.8mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (59.109mm,67.972mm)(59.17mm,68.033mm) on Bottom Layer Actual Width = 0.8mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (59.17mm,68.033mm)(61.132mm,68.033mm) on Bottom Layer Actual Width = 0.8mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (60.5mm,69.873mm)(60.5mm,70mm) on Bottom Layer Actual Width = 0.8mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (60.5mm,69.873mm)(60.827mm,69.546mm) on Bottom Layer Actual Width = 0.8mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (60.5mm,70mm)(60.5mm,73mm) on Top Layer Actual Width = 0.8mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (60.733mm,67.635mm)(61.132mm,68.033mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (60.827mm,68.238mm)(60.827mm,69.546mm) on Bottom Layer Actual Width = 0.8mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (60.827mm,68.238mm)(61.032mm,68.033mm) on Bottom Layer Actual Width = 0.8mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (60mm,73.5mm)(60.5mm,73mm) on Top Layer Actual Width = 0.8mm, Target Width = 0.5mm
+Rule Violations :22
+
+Processing Rule : Width Constraint (Min=0.5mm) (Max=0.5mm) (Preferred=0.5mm) (InNet('+12V'))
+   Violation between Width Constraint: Track (29.253mm,49.491mm)(29.253mm,53.639mm) on Bottom Layer Actual Width = 1.5mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (29.253mm,49.491mm)(31.19mm,47.554mm) on Bottom Layer Actual Width = 1.5mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (29.253mm,54.227mm)(29.253mm,56.334mm) on Bottom Layer Actual Width = 1.5mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (29.253mm,54.227mm)(29.841mm,53.639mm) on Bottom Layer Actual Width = 1.5mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (29.253mm,56.334mm)(29.841mm,56.922mm) on Bottom Layer Actual Width = 1.5mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (29.841mm,53.639mm)(31.007mm,53.639mm) on Bottom Layer Actual Width = 1.5mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (29.841mm,56.922mm)(29.922mm,56.922mm) on Bottom Layer Actual Width = 1.5mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (29.922mm,56.922mm)(32.611mm,59.611mm) on Bottom Layer Actual Width = 1.5mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (31.007mm,53.639mm)(31.146mm,53.5mm) on Bottom Layer Actual Width = 1.5mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (31.19mm,47.5mm)(31.19mm,47.554mm) on Bottom Layer Actual Width = 1.5mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (32.611mm,59.611mm)(39mm,59.611mm) on Bottom Layer Actual Width = 1.5mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (39mm,59.611mm)(40.5mm,59.611mm) on Bottom Layer Actual Width = 1.5mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (40.5mm,59.611mm)(40.5mm,97mm) on Bottom Layer Actual Width = 1.5mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (40.5mm,59.611mm)(41.345mm,59.611mm) on Bottom Layer Actual Width = 1.5mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (40.5mm,97mm)(43.519mm,100.019mm) on Bottom Layer Actual Width = 1.5mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (42mm,59.611mm)(50.5mm,59.611mm) on Bottom Layer Actual Width = 1mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (43.519mm,100.019mm)(45.79mm,100.019mm) on Bottom Layer Actual Width = 1.5mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (45.79mm,100.019mm)(45.847mm,100.076mm) on Bottom Layer Actual Width = 1.5mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (50.5mm,59.611mm)(50.5mm,64.773mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (50.5mm,59.611mm)(52.682mm,59.611mm) on Bottom Layer Actual Width = 1mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (50.5mm,64.773mm)(50.793mm,65.066mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (50.793mm,65.066mm)(52.007mm,65.066mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (52.682mm,59.611mm)(52.793mm,59.5mm) on Bottom Layer Actual Width = 1mm, Target Width = 0.5mm
+Rule Violations :23
+
+Processing Rule : Width Constraint (Min=0.5mm) (Max=0.5mm) (Preferred=0.5mm) (All)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.5mm) (Max=0.5mm) (Preferred=0.5mm) (InxNetClass('All xNets'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.5mm) (Max=0.5mm) (Preferred=0.5mm) (InNet('+3V3'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.5mm) (Max=0.5mm) (Preferred=0.5mm) (InNet('NetC5_1'))
+   Violation between Width Constraint: Track (37.5mm,76.5mm)(39.877mm,76.5mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (39.877mm,76.5mm)(40.05mm,76.327mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (49.427mm,91.073mm)(49.427mm,93.427mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (49.427mm,91.073mm)(49.801mm,90.699mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (49.5mm,100.468mm)(49.516mm,100.484mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (49.5mm,93.5mm)(49.742mm,93.5mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (49.742mm,93.5mm)(50.34mm,92.903mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (49.801mm,90.699mm)(55.5mm,90.699mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (50.34mm,92.903mm)(54.097mm,92.903mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (54.097mm,92.903mm)(54.5mm,92.5mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (54.5mm,89.45mm)(54.5mm,92.5mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (54.5mm,92.5mm)(57mm,92.5mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (57.268mm,92.768mm)(57.268mm,94.468mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (57.268mm,94.468mm)(57.8mm,95mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (57mm,92.5mm)(57.268mm,92.768mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+Rule Violations :15
+
+Processing Rule : Width Constraint (Min=0.5mm) (Max=0.5mm) (Preferred=0.5mm) (InNet('NetU1_CN3_11'))
+   Violation between Width Constraint: Track (41.95mm,76.327mm)(42.123mm,76.5mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (41.95mm,76.3mm)(41.95mm,76.327mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (42.123mm,76.5mm)(43.851mm,76.5mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (43.851mm,76.5mm)(44mm,76.351mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (44.324mm,74.676mm)(45.847mm,74.676mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (44mm,75mm)(44.324mm,74.676mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (44mm,75mm)(44mm,76.351mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+Rule Violations :7
+
+Processing Rule : Width Constraint (Min=0.5mm) (Max=0.5mm) (Preferred=0.5mm) (InNet('NetR2_1'))
+   Violation between Width Constraint: Track (55.071mm,72.625mm)(55.071mm,73.023mm) on Bottom Layer Actual Width = 0.8mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (55.071mm,73.023mm)(55.273mm,73.224mm) on Bottom Layer Actual Width = 0.8mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (55.273mm,73.224mm)(55.5mm,73.224mm) on Bottom Layer Actual Width = 0.8mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (55mm,66.365mm)(55mm,72.554mm) on Bottom Layer Actual Width = 0.8mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (55mm,66.365mm)(56.964mm,66.365mm) on Bottom Layer Actual Width = 0.8mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (55mm,72.554mm)(55.071mm,72.625mm) on Bottom Layer Actual Width = 0.8mm, Target Width = 0.5mm
+Rule Violations :6
+
+Processing Rule : Width Constraint (Min=0.5mm) (Max=0.5mm) (Preferred=0.5mm) (InNet('NetR8_1'))
+   Violation between Width Constraint: Track (45.847mm,72.136mm)(47.136mm,72.136mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (47.136mm,72.136mm)(47.5mm,72.5mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (47.5mm,72.5mm)(47.5mm,84.851mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (47.5mm,84.851mm)(47.649mm,85mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (47.649mm,85mm)(49.851mm,85mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (49.851mm,85mm)(50mm,85.149mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (49.851mm,85mm)(52.063mm,85mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (50mm,85.149mm)(50mm,86.475mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (52.063mm,85mm)(52.079mm,84.984mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (52.079mm,84.984mm)(52.921mm,84.984mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (52.921mm,84.984mm)(52.937mm,85mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (52.937mm,85mm)(59mm,85mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (59.5mm,85.5mm)(59.5mm,86.475mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (59mm,85mm)(59.5mm,85.5mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+Rule Violations :14
+
+Processing Rule : Width Constraint (Min=0.5mm) (Max=0.5mm) (Preferred=0.5mm) (InNet('NetR4_2'))
+   Violation between Width Constraint: Track (51.5mm,73.224mm)(51.727mm,73.224mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (51.727mm,73.224mm)(52.933mm,74.43mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (52.933mm,74.43mm)(56.579mm,74.43mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (56.579mm,74.43mm)(56.964mm,74.046mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (56.964mm,68.905mm)(56.964mm,74.046mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+Rule Violations :5
+
+Processing Rule : Width Constraint (Min=0.5mm) (Max=0.5mm) (Preferred=0.5mm) (InNet('NetR5_2'))
+   Violation between Width Constraint: Track (28.5mm,61mm)(28.5mm,71.851mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (28.5mm,61mm)(49mm,61mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (28.5mm,71.851mm)(28.649mm,72mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (28.649mm,72mm)(30.471mm,72mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (30.471mm,72mm)(30.607mm,72.136mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (30.607mm,72.136mm)(32.339mm,72.136mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (32.339mm,72.136mm)(33.5mm,70.975mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (33.839mm,71.136mm)(34mm,70.975mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (49.149mm,66.365mm)(52.036mm,66.365mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (49mm,61mm)(49mm,66.216mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (49mm,66.216mm)(49.149mm,66.365mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+Rule Violations :11
+
+Processing Rule : Width Constraint (Min=0.5mm) (Max=0.5mm) (Preferred=0.5mm) (InNet('NetR1_2'))
+   Violation between Width Constraint: Track (30.607mm,64.516mm)(34.202mm,64.516mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (34.202mm,64.516mm)(35mm,64.475mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (35.546mm,62.5mm)(47.367mm,62.5mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (35mm,63.046mm)(35.546mm,62.5mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (35mm,63.046mm)(35mm,64.475mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (35mm,64.475mm)(35mm,64.475mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (47.367mm,62.5mm)(47.5mm,62.633mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (47.5mm,62.633mm)(47.5mm,66.486mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (47.5mm,66.486mm)(48.649mm,67.635mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (48.649mm,67.635mm)(52.036mm,67.635mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+Rule Violations :10
+
+Processing Rule : Width Constraint (Min=0.5mm) (Max=0.5mm) (Preferred=0.5mm) (InNet('NetQ1_1'))
+   Violation between Width Constraint: Track (55.5mm,75.776mm)(55.776mm,75.5mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (55.776mm,75.5mm)(61.5mm,75.5mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (58.04mm,61.93mm)(58.04mm,62.755mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (58.04mm,61.93mm)(58.04mm,62.795mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (58.04mm,62.755mm)(58.73mm,63.445mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (58.73mm,63.445mm)(59.555mm,63.445mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (59.555mm,63.445mm)(62mm,65.89mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (61.5mm,75.5mm)(62mm,75mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (62mm,65.89mm)(62mm,72mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (62mm,72mm)(62mm,75mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+Rule Violations :10
+
+Processing Rule : Width Constraint (Min=0.5mm) (Max=0.5mm) (Preferred=0.5mm) (InNet('NetP2_1'))
+   Violation between Width Constraint: Track (37.5mm,73.5mm)(39.877mm,73.5mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (39.877mm,73.5mm)(40.05mm,73.673mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (40.05mm,72.149mm)(40.05mm,73.673mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (40.05mm,72.149mm)(40.199mm,72mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (40.05mm,73.673mm)(40.05mm,73.7mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (40.199mm,72mm)(43mm,72mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (43.639mm,91.725mm)(43.639mm,92mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (43.639mm,91.725mm)(44.139mm,91.225mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (43mm,72mm)(44.139mm,73.139mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (44.139mm,73.139mm)(44.139mm,91.225mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (49.75mm,89.525mm)(50mm,89.525mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (50.25mm,89.525mm)(50.798mm,88.977mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (50mm,89.525mm)(50.25mm,89.525mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+Rule Violations :13
+
+Processing Rule : Width Constraint (Min=0.5mm) (Max=0.5mm) (Preferred=0.5mm) (InNet('NetQ2_1'))
+   Violation between Width Constraint: Track (49.149mm,68.5mm)(52.92mm,68.5mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (49.709mm,73.227mm)(49.709mm,75.261mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (49.709mm,75.261mm)(50.224mm,75.776mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (49mm,68.649mm)(49.149mm,68.5mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (49mm,68.649mm)(49mm,72.5mm) on Top Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (49mm,72.518mm)(49.709mm,73.227mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (49mm,72.5mm)(49mm,72.518mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (50.224mm,75.776mm)(51.5mm,75.776mm) on Bottom Layer Actual Width = 0.7mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (52.92mm,68.5mm)(52.92mm,68.5mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+Rule Violations :9
+
+Processing Rule : Width Constraint (Min=0.5mm) (Max=0.5mm) (Preferred=0.5mm) (InNet('NetQ4_1'))
+   Violation between Width Constraint: Track (30.607mm,79.756mm)(31.863mm,78.5mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (31.863mm,78.5mm)(33mm,78.5mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (33mm,78.5mm)(33mm,78.721mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (33mm,78.5mm)(34mm,79.5mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (33mm,78.721mm)(34mm,79.721mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (34mm,79.5mm)(34mm,81.5mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (34mm,79.721mm)(34mm,81.475mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+Rule Violations :7
+
+Processing Rule : Width Constraint (Min=0.5mm) (Max=0.5mm) (Preferred=0.5mm) (InNet('NetQ3_1'))
+   Violation between Width Constraint: Track (30.607mm,84.836mm)(30.771mm,85mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (30.607mm,84.836mm)(32.347mm,83.096mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (30.771mm,85mm)(33.31mm,85mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (32.347mm,83.096mm)(37.351mm,83.096mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (33.31mm,85mm)(33.459mm,85.149mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (33.459mm,85.149mm)(33.459mm,87.959mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (33.459mm,87.959mm)(34.5mm,89mm) on Bottom Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (37.351mm,83.096mm)(37.5mm,82.947mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+   Violation between Width Constraint: Track (37.5mm,81.475mm)(37.5mm,82.947mm) on Top Layer Actual Width = 0.254mm, Target Width = 0.5mm
+Rule Violations :9
+
+Processing Rule : Routing Topology Rule(Topology=Shortest) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=0.508mm) (Conductor Width=0.254mm) (Air Gap=0.254mm) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=0.025mm) (Max=2.54mm) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=0.254mm) (IsPad),(All)
+   Violation between Silk To Solder Mask Clearance Constraint: (0.22mm < 0.254mm) Between Arc (34.5mm,89mm) on Bottom Overlay And Pad Q3-1(34.5mm,89mm) on Bottom Layer [Bottom Overlay] to [Bottom Solder] clearance [0.22mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.22mm < 0.254mm) Between Arc (34mm,81.5mm) on Bottom Overlay And Pad Q4-1(34mm,81.5mm) on Bottom Layer [Bottom Overlay] to [Bottom Solder] clearance [0.22mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.2mm < 0.254mm) Between Pad C5-1(57.8mm,95mm) on Top Layer And Track (58.4mm,93.2mm)(58.4mm,93.9mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.2mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.2mm < 0.254mm) Between Pad C5-1(57.8mm,95mm) on Top Layer And Track (58.4mm,96.1mm)(58.4mm,96.8mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.2mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.2mm < 0.254mm) Between Pad C5-2(52.2mm,95mm) on Top Layer And Track (51.6mm,91.6mm)(51.6mm,93.9mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.2mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.2mm < 0.254mm) Between Pad C5-2(52.2mm,95mm) on Top Layer And Track (51.6mm,96.1mm)(51.6mm,98.4mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.2mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Pad CR1-1(31.146mm,53.5mm) on Bottom Layer And Text ".Designator" (29.508mm,54.135mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.173mm < 0.254mm) Between Pad R1-1(35mm,67.525mm) on Top Layer And Text "R5" (32.667mm,68.5mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.173mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.204mm < 0.254mm) Between Pad R2-1(55.5mm,73.224mm) on Bottom Layer And Track (54.625mm,74.126mm)(54.625mm,74.874mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.204mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.204mm < 0.254mm) Between Pad R2-1(55.5mm,73.224mm) on Bottom Layer And Track (56.375mm,74.126mm)(56.375mm,74.874mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.204mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.203mm < 0.254mm) Between Pad R2-2(55.5mm,75.776mm) on Bottom Layer And Track (54.625mm,74.126mm)(54.625mm,74.874mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.203mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.203mm < 0.254mm) Between Pad R2-2(55.5mm,75.776mm) on Bottom Layer And Track (56.375mm,74.126mm)(56.375mm,74.874mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.203mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.203mm < 0.254mm) Between Pad R4-1(51.5mm,75.776mm) on Bottom Layer And Track (50.625mm,74.126mm)(50.625mm,74.874mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.203mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.203mm < 0.254mm) Between Pad R4-1(51.5mm,75.776mm) on Bottom Layer And Track (52.375mm,74.126mm)(52.375mm,74.874mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.203mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.203mm < 0.254mm) Between Pad R4-2(51.5mm,73.224mm) on Bottom Layer And Track (50.625mm,74.126mm)(50.625mm,74.874mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.203mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.203mm < 0.254mm) Between Pad R4-2(51.5mm,73.224mm) on Bottom Layer And Track (52.375mm,74.126mm)(52.375mm,74.874mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.203mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.148mm < 0.254mm) Between Pad R6-2(37.5mm,84.525mm) on Top Layer And Text "R6" (36.667mm,85.475mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.148mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.173mm < 0.254mm) Between Pad R7-2(34mm,84.525mm) on Top Layer And Text "R7" (33.167mm,85.5mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.173mm]
+Rule Violations :18
+
+Processing Rule : Silk to Silk (Clearance=0.254mm) (All),(All)
+   Violation between Silk To Silk Clearance Constraint: (0.164mm < 0.254mm) Between Text "*" (51.465mm,64.664mm) on Bottom Overlay And Track (52.379mm,64.371mm)(56.621mm,64.371mm) on Bottom Overlay Silk Text to Silk Clearance [0.164mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text ".Designator" (29.508mm,54.135mm) on Bottom Overlay And Track (28.428mm,53.5mm)(29.698mm,53.5mm) on Bottom Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (0.241mm < 0.254mm) Between Text ".Designator" (29.508mm,54.135mm) on Bottom Overlay And Track (28.682mm,53.5mm)(29.444mm,52.865mm) on Bottom Overlay Silk Text to Silk Clearance [0.241mm]
+   Violation between Silk To Silk Clearance Constraint: (0.15mm < 0.254mm) Between Text ".Designator" (29.508mm,54.135mm) on Bottom Overlay And Track (28.682mm,53.5mm)(29.444mm,52.992mm) on Bottom Overlay Silk Text to Silk Clearance [0.15mm]
+   Violation between Silk To Silk Clearance Constraint: (0.06mm < 0.254mm) Between Text ".Designator" (29.508mm,54.135mm) on Bottom Overlay And Track (28.682mm,53.5mm)(29.444mm,53.119mm) on Bottom Overlay Silk Text to Silk Clearance [0.06mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text ".Designator" (29.508mm,54.135mm) on Bottom Overlay And Track (28.682mm,53.5mm)(29.444mm,53.246mm) on Bottom Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text ".Designator" (29.508mm,54.135mm) on Bottom Overlay And Track (28.682mm,53.5mm)(29.444mm,53.373mm) on Bottom Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text ".Designator" (29.508mm,54.135mm) on Bottom Overlay And Track (28.682mm,53.5mm)(29.444mm,53.627mm) on Bottom Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text ".Designator" (29.508mm,54.135mm) on Bottom Overlay And Track (28.682mm,53.5mm)(29.444mm,53.754mm) on Bottom Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text ".Designator" (29.508mm,54.135mm) on Bottom Overlay And Track (28.682mm,53.5mm)(29.444mm,53.881mm) on Bottom Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text ".Designator" (29.508mm,54.135mm) on Bottom Overlay And Track (28.682mm,53.5mm)(29.444mm,54.008mm) on Bottom Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (0.048mm < 0.254mm) Between Text ".Designator" (29.508mm,54.135mm) on Bottom Overlay And Track (28.682mm,53.5mm)(29.444mm,54.135mm) on Bottom Overlay Silk Text to Silk Clearance [0.048mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text ".Designator" (29.508mm,54.135mm) on Bottom Overlay And Track (29.444mm,52.865mm)(29.444mm,54.135mm) on Bottom Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (0.127mm < 0.254mm) Between Text "Q2" (47.816mm,67.135mm) on Top Overlay And Track (47.498mm,58.674mm)(47.498mm,108.966mm) on Top Overlay Silk Text to Silk Clearance [0.127mm]
+Rule Violations :14
+
+Processing Rule : Net Antennae (Tolerance=0mm) (All)
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (All)
+Rule Violations :0
+
+
+Violations Detected : 246
+Waived Violations : 0
+Time Elapsed        : 00:00:01
